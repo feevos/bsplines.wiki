@@ -1,4 +1,4 @@
-#Class bspline_basis  
+#B-spline_basis  
 
 This class is included in the file `bsplines.hpp`. In order to use, you need to include 
 ```c++
